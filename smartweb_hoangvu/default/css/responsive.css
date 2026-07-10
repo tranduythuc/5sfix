@@ -1,0 +1,13 @@
+@media only screen and (max-width:1024px){#elife-body .elife-sidebar-left{display:none;}
+#elife-body .elife-content{width:100%;margin-left:0;}
+#elife-body .elife-sidebar-right{display:none;}
+.elife-navigation{display:none;}
+#elife-mobile-navigation{display:block;}
+#sb-site{margin-top:56px;}
+#elife-header-content{display:none;}
+#elife-menu > ul{margin-left:0 !important;}
+.elife-page-wrapper{width:100%;}
+.lazy-size{height:auto;}
+#layout_home #elife-splash-section{padding-top:0;}
+#elife-splash-section{padding-top:0;}
+}

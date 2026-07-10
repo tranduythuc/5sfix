@@ -1,0 +1,11 @@
+#layout_home{background:#fff;}
+.w300-h200{width:300px;height:200px;}
+.w270-h270{width:270px;height:270px;}
+#elife-header{}
+#elife-splash-section{padding-top:171px;}
+#layout_order #elife-splash-section{padding-top:72px;}
+.elife-splash{margin-bottom:30px;}
+#elife-body{min-height:480px;margin-top:30px;margin-bottom:30px;}
+#layout_home #elife-body{display:none;}
+#layout_contactmap #elife-body{min-height:480px;margin-top:0;margin-bottom:0;}
+.elife-sitemap-title h1{}

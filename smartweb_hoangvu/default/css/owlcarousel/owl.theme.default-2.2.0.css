@@ -1,0 +1,93 @@
+.owl-theme .owl-nav {
+    margin-top: 10px;
+    text-align: center;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.owl-theme .owl-nav [class*='owl-'] {
+    color: #FFF;
+    font-size: 14px;
+    margin: 5px;
+    padding: 4px 7px;
+    /*background: #D6D6D6;*/
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.owl-theme .owl-nav [class*='owl-']:hover {
+    /*background: #869791;*/
+    color: #FFF;
+    text-decoration: none;
+}
+
+.owl-theme .owl-nav .disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.owl-theme .owl-nav.disabled + .owl-dots {
+    margin-top: 10px;
+}
+
+.owl-theme .owl-dots {
+    text-align: center;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.owl-theme .owl-dots .owl-dot {
+    display: inline-block;
+    zoom: 1;
+    *display: inline;
+}
+
+.owl-theme .owl-dots .owl-dot span {
+    width: 10px;
+    height: 10px;
+    margin: 5px 7px;
+    background: #D6D6D6;
+    display: block;
+    -webkit-backface-visibility: visible;
+    transition: opacity 200ms ease;
+    border-radius: 30px;
+}
+
+.owl-theme .owl-dots .owl-dot.active span, .owl-theme .owl-dots .owl-dot:hover span {
+    background: #869791;
+}
+
+
+
+
+
+/*** custom ***/
+.owl-theme .owl-nav {
+    margin-top: 0;
+}
+
+.owl-theme .owl-prev {
+    left: -15px;
+    top: 50%;
+    margin: -13px 0 0 0 !important;
+}
+
+.owl-theme .owl-next {
+    right: -15px;
+    top: 50%;
+    margin: -13px 0 0 0 !important;
+}
+
+.owl-prev {
+    position: absolute;
+    background: rgba(0, 0, 0, 0) url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+Cjxzdmcgd2lkdGg9IjE1cHgiIGhlaWdodD0iMjZweCIgdmlld0JveD0iMCAwIDE1IDI2IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgogICAgPCEtLSBHZW5lcmF0b3I6IFNrZXRjaCAzOS4xICgzMTcyMCkgLSBodHRwOi8vd3d3LmJvaGVtaWFuY29kaW5nLmNvbS9za2V0Y2ggLS0+CiAgICA8dGl0bGU+YXJyb3ctcHJldi1kYXJrPC90aXRsZT4KICAgIDxkZXNjPkNyZWF0ZWQgd2l0aCBTa2V0Y2guPC9kZXNjPgogICAgPGRlZnM+PC9kZWZzPgogICAgPGcgaWQ9IlBhZ2UtMSIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIGZpbGw9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCI+CiAgICAgICAgPGcgaWQ9ImFycm93LXByZXYtZGFyayIgZmlsbD0iIzRDNEM0QyI+CiAgICAgICAgICAgIDxwb2x5bGluZSBpZD0iUmVjdGFuZ2xlLXBhdGgiIHBvaW50cz0iMC4wMjkyODkzMjg5IDEzLjE3Nzg4NjIgMS41NjkzNTI2MSAxMS42MDEzMTExIDE0LjA4MjM2NjYgMjQuNDEwOTgzNyAxMi41NDIzMDMzIDI1Ljk4NzU1ODggMC4wMjkyODkzMjg5IDEzLjE3Nzg4NjIiPjwvcG9seWxpbmU+CiAgICAgICAgICAgIDxwb2x5bGluZSBpZD0iUmVjdGFuZ2xlLXBhdGgiIHBvaW50cz0iMC4wODg5MDE1NDEzIDEzLjExMjg4NjIgMTIuNjAxOTE1NSAwLjMwMzIxMzY1MyAxNC4xNDE5Nzg4IDEuODc5Nzg4NzYgMS42Mjg5NjQ4MiAxNC42ODk0NjEzIDAuMDg4OTAxNTQxMyAxMy4xMTI4ODYyIj48L3BvbHlsaW5lPgogICAgICAgIDwvZz4KICAgIDwvZz4KPC9zdmc+") no-repeat scroll center center;
+    height: 26px;
+    width: 15px;
+}
+
+.owl-next {
+    position: absolute;
+    background: rgba(0, 0, 0, 0) url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+Cjxzdmcgd2lkdGg9IjE1cHgiIGhlaWdodD0iMjZweCIgdmlld0JveD0iMCAwIDE1IDI2IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgogICAgPCEtLSBHZW5lcmF0b3I6IFNrZXRjaCAzOS4xICgzMTcyMCkgLSBodHRwOi8vd3d3LmJvaGVtaWFuY29kaW5nLmNvbS9za2V0Y2ggLS0+CiAgICA8dGl0bGU+YXJyb3ctcHJldi1kYXJrPC90aXRsZT4KICAgIDxkZXNjPkNyZWF0ZWQgd2l0aCBTa2V0Y2guPC9kZXNjPgogICAgPGRlZnM+PC9kZWZzPgogICAgPGcgaWQ9IlBhZ2UtMSIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIGZpbGw9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCI+CiAgICAgICAgPGcgaWQ9ImFycm93LXByZXYtZGFyayIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNy41MDAwMDAsIDEzLjAwMDAwMCkgcm90YXRlKC0xODAuMDAwMDAwKSB0cmFuc2xhdGUoLTcuNTAwMDAwLCAtMTMuMDAwMDAwKSAiIGZpbGw9IiM0QzRDNEMiPgogICAgICAgICAgICA8cG9seWxpbmUgaWQ9IlJlY3RhbmdsZS1wYXRoIiBwb2ludHM9IjAuMDI5Mjg5MzI4OSAxMy4xNzc4ODYyIDEuNTY5MzUyNjEgMTEuNjAxMzExMSAxNC4wODIzNjY2IDI0LjQxMDk4MzcgMTIuNTQyMzAzMyAyNS45ODc1NTg4IDAuMDI5Mjg5MzI4OSAxMy4xNzc4ODYyIj48L3BvbHlsaW5lPgogICAgICAgICAgICA8cG9seWxpbmUgaWQ9IlJlY3RhbmdsZS1wYXRoIiBwb2ludHM9IjAuMDg4OTAxNTQxMyAxMy4xMTI4ODYyIDEyLjYwMTkxNTUgMC4zMDMyMTM2NTMgMTQuMTQxOTc4OCAxLjg3OTc4ODc2IDEuNjI4OTY0ODIgMTQuNjg5NDYxMyAwLjA4ODkwMTU0MTMgMTMuMTEyODg2MiI+PC9wb2x5bGluZT4KICAgICAgICA8L2c+CiAgICA8L2c+Cjwvc3ZnPg==") no-repeat scroll center center !important;
+    height: 26px;
+    width: 15px;
+}
+

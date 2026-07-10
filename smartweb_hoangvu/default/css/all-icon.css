@@ -1,0 +1,49 @@
+.all-icon {
+    background: url(../image/all_icon.png);
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.all-icon.icon-email {
+    width: 21px;
+    height: 21px;
+    background-position: 0 0;
+}
+
+.all-icon.icon-account {
+    width: 20px;
+    height: 21px;
+    background-position: 0 -21px;
+}
+
+.all-icon.icon-location {
+    width: 27px;
+    height: 39px;
+    background-position: -103px 0;
+}
+
+.all-icon.icon-phone {
+    width: 36px;
+    height: 36px;
+    background-position: -182px 0;
+}
+
+
+
+
+
+/***********************************************************************************************************************
+RETINA
+**********************************************************************************************************************/
+@media
+only screen and (-webkit-min-device-pixel-ratio: 2),
+only screen and (   min--moz-device-pixel-ratio: 2),
+only screen and (     -o-min-device-pixel-ratio: 2/1),
+only screen and (        min-device-pixel-ratio: 2),
+only screen and (                min-resolution: 192dpi),
+only screen and (                min-resolution: 2dppx) {
+
+
+
+
+}
